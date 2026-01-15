@@ -1,0 +1,540 @@
+[
+  {
+    "description": "    As a visitor to the Ubel website\n    I want to access the homepage and verify all essential elements are present\n    So that I can navigate the site and access company information and products",
+    "elements": [
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;homepage-loads-with-correct-title-and-handles-cookie-consent",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "Homepage loads with correct title and handles cookie consent",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 250101715
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1061292466
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 276143982
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the page title should be \"Ubel | Home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:45"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53041788
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "the cookie consent banner is displayed",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20789158
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "I should be able to accept cookies by clicking \"Akkoord\"",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107147148
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 132045999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;main-navigation-menu-verification",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Main navigation menu verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 158016506
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 949689331
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 181231305
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Home"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Assortiment"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Ons bedrijf"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Specialismen"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Nieuws"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Brochures"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Informatie"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "I should see the main navigation menu with the following items:",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:20"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 238361261
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 118560924
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;header-contact-information-verification",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "Header contact information verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 211815086
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1079268435
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 107320077
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "I should see the phone number \"0742 435 334\" as a clickable link with href \"tel:0742435334\"",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28110703
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 27,
+            "name": "I should see the email \"ubel@ubel.nl\" as a clickable link with href \"mailto:ubel@ubel.nl\"",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 121311518
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 88408511
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;search-functionality-verification",
+        "keyword": "Scenario",
+        "line": 29,
+        "name": "Search functionality verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 172240493
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1409446689
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 127316270
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 30,
+            "name": "I should see a search box with placeholder \"Zoek naar producten\"",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48977582
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 31,
+            "name": "the search box should be interactive",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18868343
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 103075000
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;shopping-cart-initial-state-verification",
+        "keyword": "Scenario",
+        "line": 33,
+        "name": "Shopping cart initial state verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 208320875
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1023164201
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 111715727
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 34,
+            "name": "I should see the shopping cart icon",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:54"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23271915
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 35,
+            "name": "the cart should display \"0\" items initially",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:59"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 32147876
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 116750256
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "homepage-loading-and-basic-elements;company-logo-functionality-verification",
+        "keyword": "Scenario",
+        "line": 37,
+        "name": "Company logo functionality verification",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 156842564
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I navigate to \"https://acc.ubel.nl/home\"",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:5"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 995524637
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "I accept cookies if present",
+            "match": {
+              "location": "features/step-definitions/common-steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 186851080
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "I should see the company logo with alt text \"Ubel\"",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 52499165
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 39,
+            "name": "I click on the company logo",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 153774454
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "I should remain on the same page",
+            "match": {
+              "location": "features/step-definitions/homepage-basic-steps.ts:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 33663765
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 169645601
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "homepage-loading-and-basic-elements",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Homepage Loading and Basic Elements",
+    "tags": [],
+    "uri": "features/homepage-basic.feature"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "name": "playwrightmcp",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "test:bdd": "cucumber-js features --require-module ts-node/register --require 'features/support/**/*.ts' --require 'features/step-definitions/**/*.ts' --format progress",
+    "test:bdd:dev": "cucumber-js features --require-module ts-node/register --require 'features/support/**/*.ts' --require 'features/step-definitions/**/*.ts' --tags '@dev' --format progress",
+    "test:bdd:simple": "cucumber-js features --require-module ts-node/register --require 'features/support/**/*.ts' --require 'features/step-definitions/**/*.ts'",
+    "test:bdd:detailed": "cucumber-js features --require-module ts-node/register --require 'features/support/**/*.ts' --require 'features/step-definitions/**/*.ts' --format pretty",
+    "test:bdd:summary": "cucumber-js features --require-module ts-node/register --require 'features/support/**/*.ts' --require 'features/step-definitions/**/*.ts' --format summary"
+  }, 
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.3"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^12.5.0",
+    "playwright": "^1.57.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
